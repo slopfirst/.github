@@ -2,6 +2,8 @@
 
 We audit firmware in C, C++ and Rust before it goes to the test lab or to the first customers, in English and Spanish. The tool is open source.
 
+We are [four engineers](https://slopfirst.com/questions/what-is-slop/) in Argentina and Uruguay.
+
 - What an audit covers: https://slopfirst.com/firmware-audit/
 - En español: https://slopfirst.com/es/auditoria-de-firmware/
 - Fixes that other projects merged: https://slopfirst.com/reported/
